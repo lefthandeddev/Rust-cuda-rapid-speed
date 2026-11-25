@@ -1,0 +1,92 @@
+{
+  "append_only_window": {
+    "pr393": {
+      "cache_requested": true,
+      "cached_calls": 32,
+      "context": 497,
+      "elapsed_s": 6.358656600001268,
+      "fallback_warning": false,
+      "gpu": "NVIDIA GeForce RTX 3060 Ti",
+      "peak_allocated_bytes": 364408320,
+      "peak_reserved_bytes": 471859200,
+      "torch": "2.13.0+cu130"
+    },
+    "pr393_parity": {
+      "bit_exact": true,
+      "max_abs_difference": 0.0,
+      "outside_tolerance": 0,
+      "paths": 1024
+    },
+    "reference": {
+      "cache_requested": false,
+      "cached_calls": 0,
+      "context": 497,
+      "elapsed_s": 26.3731333000178,
+      "fallback_warning": false,
+      "gpu": "NVIDIA GeForce RTX 3060 Ti",
+      "peak_allocated_bytes": 380851712,
+      "peak_reserved_bytes": 513802240,
+      "torch": "2.13.0+cu130"
+    }
+  },
+  "comparison_commit": "6189b25227ea700edd90f303ffa97235d9d6c86c",
+  "dispatch_groups": 32,
+  "fixture": "deterministic normalized synthetic candles",
+  "full_window": {
+    "pr393": {
+      "cache_requested": true,
+      "cached_calls": 0,
+      "context": 512,
+      "elapsed_s": 26.424862799991388,
+      "fallback_warning": true,
+      "gpu": "NVIDIA GeForce RTX 3060 Ti",
+      "peak_allocated_bytes": 380911616,
+      "peak_reserved_bytes": 513802240,
+      "torch": "2.13.0+cu130"
+    },
+    "pr393_parity": {
+      "bit_exact": true,
+      "max_abs_difference": 0.0,
+      "outside_tolerance": 0,
+      "paths": 1024
+    },
+    "reference": {
+      "cache_requested": false,
+      "cached_calls": 0,
+      "context": 512,
+      "elapsed_s": 26.403281500010053,
+      "fallback_warning": false,
+      "gpu": "NVIDIA GeForce RTX 3060 Ti",
+      "peak_allocated_bytes": 380911616,
+      "peak_reserved_bytes": 513802240,
+      "torch": "2.13.0+cu130"
+    },
+    "rust_cuda": {
+      "elapsed_s": 1.2615729,
+      "fallback_rows": 75,
+      "parity": {
+        "bit_exact": false,
+        "max_abs_difference": 5.4836273193359375e-6,
+        "outside_tolerance": 0,
+        "paths": 1024
+      },
+      "replay_exact": true
+    }
+  },
+  "hardware": {
+    "compute_major": 8,
+    "compute_minor": 6,
+    "free_bytes": 7428112384,
+    "name": "NVIDIA GeForce RTX 3060 Ti",
+    "total_bytes": 8589410304
+  },
+  "horizon": 15,
+  "legacy_seed_batch": 32,
+  "model": "Kronos-mini",
+  "paths": 1024,
+  "sampler_status": "ATen sampling fallback: fused sampler disabled",
+  "seed": 482731,
+  "temperature": 1,
+  "top_k": 0,
+  "top_p": 1
+}

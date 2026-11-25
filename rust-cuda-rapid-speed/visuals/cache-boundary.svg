@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="490" viewBox="0 0 1200 490" role="img" aria-labelledby="title desc">
+  <title id="title">When PR 393's KV cache runs</title>
+  <desc id="desc">For a configured limit of 512, PR 393 can cache a 497-candle history plus 15 forecast steps. A 512-candle history plus 15 forecast steps requires dropping old context, so the PR selects its uncached sliding-window route.</desc>
+  <rect width="1200" height="490" rx="28" fill="#0c1426"/>
+  <g font-family="Arial,sans-serif">
+    <text x="58" y="58" fill="#7dd3fc" font-size="16" font-weight="700" letter-spacing="3">THE COMPARATOR</text>
+    <text x="56" y="117" fill="#f8fafc" font-size="42" font-weight="700">When PR #393 uses its cache</text>
+    <text x="58" y="153" fill="#b9c7db" font-size="19">Benchmark context limit 512 candles · forecast horizon 15 steps</text>
+
+    <rect x="56" y="189" width="528" height="230" rx="20" fill="#15273a" stroke="#32546a"/>
+    <text x="82" y="232" fill="#a7e5dc" font-size="16" font-weight="700" letter-spacing="2">ROOM TO APPEND</text>
+    <text x="82" y="279" fill="#f8fafc" font-size="36" font-weight="700">497 + 15 = 512</text>
+    <text x="82" y="313" fill="#d7e3f3" font-size="19">History and forecast fit the window.</text>
+    <rect x="82" y="342" width="469" height="50" rx="9" fill="#1e3d47"/>
+    <text x="100" y="374" fill="#a7e5dc" font-size="20" font-weight="700">KV cache runs · 32 cached calls</text>
+
+    <rect x="616" y="189" width="528" height="230" rx="20" fill="#252339" stroke="#56466c"/>
+    <text x="642" y="232" fill="#ffd7a4" font-size="16" font-weight="700" letter-spacing="2">WINDOW MUST SLIDE</text>
+    <text x="642" y="279" fill="#f8fafc" font-size="36" font-weight="700">512 + 15 = 527</text>
+    <text x="642" y="313" fill="#d7e3f3" font-size="19">Generating more steps requires dropping old context.</text>
+    <rect x="642" y="342" width="469" height="50" rx="9" fill="#3a3047"/>
+    <text x="660" y="374" fill="#ffd7a4" font-size="20" font-weight="700">Uncached fallback · 0 cached calls</text>
+
+    <text x="58" y="456" fill="#a7b8d2" font-size="16">Cache-call counts from the one-case Mini comparison on the RTX 4090 Laptop GPU.</text>
+  </g>
+</svg>

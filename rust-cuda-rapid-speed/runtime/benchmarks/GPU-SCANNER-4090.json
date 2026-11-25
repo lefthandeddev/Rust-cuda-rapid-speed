@@ -1,0 +1,21 @@
+{
+  "test": "scanner only",
+  "platform": "Windows x64",
+  "gpu_name": "NVIDIA GeForce RTX 4090 Laptop GPU",
+  "compute_capability": "8.9",
+  "gpu_memory_mib": 16376,
+  "driver_version": "616.64",
+  "cuda13_arch_candidate": true,
+  "driver_candidate": true,
+  "nvcc_13_0_detected": true,
+  "msvc_detected": true,
+  "rustc_detected_on_path": false,
+  "cargo_detected_on_path": false,
+  "libtorch_detected": false,
+  "scanner_exit_code": 2,
+  "result": "GPU detected; prerequisites incomplete in SSH session",
+  "inference_tested": false,
+  "speed_tested": false,
+  "parity_tested": false,
+  "scanner_sha256": "55d2a9b142be610b96280537582df22841339d4f77859a339ae6fe5457fe3832"
+}

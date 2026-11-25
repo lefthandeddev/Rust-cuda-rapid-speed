@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">One measured full-window benchmark: approximately 21 times faster</title>
+  <desc id="desc">On one synthetic Kronos-mini case on an RTX 3060 Ti, PR 393 with full-window cache fallback took 26.47 seconds and the Rust CUDA backend took 1.26 seconds for 1024 paths. A single measurement per route, with another GPU workload active.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#15223b"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#60a5fa"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  </defs>
+  <rect width="1200" height="520" rx="28" fill="url(#bg)"/>
+  <circle cx="1090" cy="38" r="180" fill="#a78bfa" opacity=".055"/>
+  <text x="66" y="66" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">ONE MEASURED FULL-WINDOW CASE</text>
+  <text x="64" y="132" fill="#f8fafc" font-family="Arial,sans-serif" font-size="45" font-weight="700">More paths. Less waiting.</text>
+  <text x="66" y="166" fill="#b9c7db" font-family="Arial,sans-serif" font-size="20">Kronos-mini · 1,024 paths · 512 history + 15 forecast steps</text>
+  <rect x="830" y="66" width="300" height="112" rx="18" fill="#1c2d49" stroke="#405377"/>
+  <text x="856" y="116" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="44" font-weight="700">~21×</text>
+  <text x="856" y="149" fill="#d7e3f3" font-family="Arial,sans-serif" font-size="17">faster in this test</text>
+  <line x1="310" y1="221" x2="310" y2="390" stroke="#60728d" stroke-width="2"/>
+  <text x="66" y="251" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="19" font-weight="700">PR #393</text>
+  <text x="66" y="276" fill="#a8b6c9" font-family="Arial,sans-serif" font-size="15">full-window fallback</text>
+  <rect x="310" y="231" width="520" height="49" rx="8" fill="#61748f"/>
+  <text x="848" y="264" fill="#f8fafc" font-family="Arial,sans-serif" font-size="25" font-weight="700">26.47 s</text>
+  <text x="66" y="342" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="19" font-weight="700">Rust / CUDA</text>
+  <text x="66" y="367" fill="#a8b6c9" font-family="Arial,sans-serif" font-size="15">shared prefixes</text>
+  <rect x="310" y="322" width="24.75" height="49" rx="8" fill="url(#accent)"/>
+  <text x="350" y="355" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="25" font-weight="700">1.26 s</text>
+  <line x1="66" y1="421" x2="1134" y2="421" stroke="#31415d"/>
+  <text x="66" y="452" fill="#c6d3e4" font-family="Arial,sans-serif" font-size="16">RTX 3060 Ti · FP32 · one synthetic input · timings exclude loading and archive writes</text>
+  <text x="66" y="478" fill="#9fb0c9" font-family="Arial,sans-serif" font-size="15">One run per route, measured at different times with another GPU task active. See benchmark notes.</text>
+</svg>

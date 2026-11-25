@@ -1,0 +1,35 @@
+{
+  "fields": {
+    "amount": {
+      "mean": 51527.3515625,
+      "scale": 6199.0166015625
+    },
+    "close": {
+      "mean": 102.16928100585938,
+      "scale": 1.2946035861968994
+    },
+    "high": {
+      "mean": 102.29843139648438,
+      "scale": 1.294588327407837
+    },
+    "low": {
+      "mean": 102.02456665039062,
+      "scale": 1.294434905052185
+    },
+    "open": {
+      "mean": 102.15371704101562,
+      "scale": 1.2944835424423218
+    },
+    "volume": {
+      "mean": 504.38671875,
+      "scale": 60.77336120605469
+    }
+  },
+  "history_rows": 512,
+  "origin_ms": 1704067200000,
+  "parquet_round_trip_exact": true,
+  "scale_epsilon": 0.00001,
+  "source_rows": 515,
+  "variance": "population",
+  "window_start_ms": 1704036480000
+}

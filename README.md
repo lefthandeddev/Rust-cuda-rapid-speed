@@ -1,3 +1,65 @@
+# Rust-CUDA Rapid Speed for Kronos
+
+**A Rust/CUDA prototype for generating 1,024 individual Kronos forecast paths from a full 512-candle history.** On an RTX 4090 Laptop GPU, warmed median inference took **0.71 s for Mini**, **2.05 s for Small**, and **5.36 s for Base**. The comparison is against PR #393’s uncached sliding-window fallback. One Base path exceeded the parity tolerance.
+
+![RTX 4090 Laptop GPU comparison on continuous AC power across Mini, Small and Base, with one Base path outside parity tolerance](rust-cuda-rapid-speed/visuals/matrix-4090-ac.svg)
+
+## What the speedup compares
+
+![With a configured limit of 512, PR 393 uses the KV cache for 497 history candles plus 15 forecast steps and selects its uncached fallback for 512 history candles plus 15 forecast steps](rust-cuda-rapid-speed/visuals/cache-boundary.svg)
+
+Anpl1623’s KV cache in PR #393 speeds up forecasts that fit within the configured context limit. In the direct Mini comparison, **497 history candles + 15 forecast steps** fit exactly. PR #393 used its cache in all 32 batches and improved from **11.32 s on stock Kronos to 8.48 s**, with bit-for-bit matching paths. At **512 + 15**, the PR deliberately calls its uncached fallback because the window must drop old context. The **42.2× Base result measures that full-window fallback**. [PR #393](https://github.com/shiyu-coder/Kronos/pull/393)
+
+### Same full window, four measured routes
+
+One warmed Mini fixture on the RTX 4090 Laptop GPU, with continuous AC power and no standby transitions.
+
+| Route at 512 + 15 | Time | Paths within tolerance vs. stock |
+| --- | ---: | ---: |
+| Stock Kronos, default matmul precision | 11.65 s | Baseline |
+| PR #393, uncached fallback | 11.69 s | 1,024 / 1,024, bit-for-bit |
+| Stock Kronos, PyTorch `high` matmul precision | 8.25 s | 0 / 1,024 |
+| Rust/CUDA | 0.82 s | 1,024 / 1,024 |
+
+The stock and PR rows time one run each. The Rust/CUDA row is the median of two runs, and its native replay was exact. This direct comparison covers Mini on one input. The following matrix covers all three models using PR #393 as the reference. [Direct comparison receipt](rust-cuda-rapid-speed/runtime/benchmarks/THREE-WAY-4090-AC.json) · [Power and standby verification](rust-cuda-rapid-speed/runtime/benchmarks/THREE-WAY-4090-AC-POWER.json)
+
+## Verified AC benchmark
+
+The test used a configured **512-candle context limit**, **15 forecast steps**, and **1,024 paths per case**, with three generated histories and seeds per checkpoint.
+
+| Checkpoint | PR #393 fallback | Rust/CUDA | Speedup | Paths within tolerance |
+| --- | ---: | ---: | ---: | ---: |
+| Mini | 11.78 s | 0.71 s | 16.6× | 3,072 / 3,072 |
+| Small | 59.72 s | 2.05 s | 29.1× | 3,072 / 3,072 |
+| Base | 226.05 s | 5.36 s | 42.2× | 3,071 / 3,072 |
+
+**Base has a reproducible parity failure.** One path on the uptrend fixture at seed `77119` exceeded the fixed tolerance of 0.0005 normalized units plus two float32 ULPs. All 9,216 native trajectories replayed exactly. Windows recorded continuous AC power. Both routes warmed up before timing, and medians are across the three cases per model. [Benchmark audit guide](rust-cuda-rapid-speed/runtime/benchmarks/AUDIT.md) · [AC matrix](rust-cuda-rapid-speed/runtime/benchmarks/MATRIX-4090-AC.json) · [Power verification](rust-cuda-rapid-speed/runtime/benchmarks/MATRIX-4090-AC-POWER.json)
+
+A separate **RTX 3060 Ti** test measured 26.47 seconds for PR #393's full-window fallback and 1.26 seconds for Rust/CUDA, about **21×** for one synthetic Mini input. All 1,024 paths stayed within tolerance in that test. [3060 Ti receipt](rust-cuda-rapid-speed/runtime/benchmarks/BENCHMARK.json)
+
+## Why it can be faster
+
+![Diagram showing one shifted historical window feeding shared prefix attention and individually retained forecast paths](rust-cuda-rapid-speed/visuals/shared-prefix.svg)
+
+When Kronos generates many possible futures, those paths share historical context. The backend computes the common historical prefix once for each window shift and reuses its attention state across paths. It keeps each path’s generated suffix and retains the complete trajectories. The project code comes from `shiyu-coder/Kronos`, with original model and tokenizer checkpoints published by NeoQuasar. [Kronos model zoo](https://github.com/shiyu-coder/Kronos#-model-zoo) · [Hugging Face checkpoints](https://huggingface.co/NeoQuasar)
+
+The current Rust/CUDA runtime exposes the full 512-candle window profile. PR #393’s append-only route remains a separate implementation for histories with room to append the forecast.
+
+## What this fork adds
+
+- **Rust/CUDA runtime** for the tested full-window inference profile, with individual paths retained.
+- **GPU and setup scanner** that reports NVIDIA hardware and prerequisites, with a local sampler check and an ATen fallback where needed.
+- **Reproducible comparison** against the PR #393 implementation, with a recorded parity receipt.
+- **Synthetic Rust/Polars candle preparation**, with a separate CPU benchmark for [inference windows and a training-data example](rust-cuda-rapid-speed/candle-prep-example/README.md#timing-repeated-windows).
+
+Start with the [runtime setup and benchmark guide](rust-cuda-rapid-speed/runtime/README.md), or read the [package overview](rust-cuda-rapid-speed/README.md). The tested runtime requires Windows x64, MSVC, CUDA 13.0 and LibTorch/PyTorch 2.13.0+cu130.
+
+We welcome reproducible issues, additional GPU test results, and pull requests. Please include your hardware, driver, runtime versions, reproduction steps, and parity results where relevant.
+
+The original Kronos project, authors, license and documentation are preserved below. [Source and third-party attribution](rust-cuda-rapid-speed/runtime/THIRD_PARTY.md).
+
+---
+
 <div align="center">
   <h2><b>Kronos: A Foundation Model for the Language of Financial Markets </b></h2>
 </div>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" role="img" aria-labelledby="title description">
+  <title id="title">Indexed candle preparation versus scanning the complete frame</title>
+  <desc id="description">Median of five passes preparing 512 windows from 16,384 synthetic minute candles. Inference preparation went from 106.16 to 73.57 milliseconds. The training window exercise went from 99.70 to 78.41 milliseconds. Both routes produced the same outputs. No model training was timed.</desc>
+  <rect width="1200" height="460" rx="28" fill="#101a2d"/>
+  <text x="60" y="55" fill="#7dd3fc" font-family="Arial,sans-serif" font-weight="700" font-size="16" letter-spacing="3">CPU PREPARATION EXPERIMENT</text>
+  <text x="58" y="108" fill="#f8fafc" font-family="Arial,sans-serif" font-weight="700" font-size="38">Same candles. Faster window selection.</text>
+  <text x="60" y="143" fill="#b9c7db" font-family="Arial,sans-serif" font-size="19">512 windows per trial · 16,384 generated candles · median of five passes</text>
+  <g font-family="Arial,sans-serif" font-size="17" fill="#dce7f8">
+    <rect x="60" y="176" width="15" height="15" rx="3" fill="#61748f"/><text x="85" y="189">Whole-frame scan</text>
+    <rect x="250" y="176" width="15" height="15" rx="3" fill="#8cc6fc"/><text x="275" y="189">Indexed slice</text>
+    <text x="60" y="244" font-weight="700">Inference windows</text>
+    <text x="60" y="340" font-weight="700">Training-window example</text>
+    <text x="909" y="229">106.16 ms</text><text x="741" y="260">73.57 ms</text>
+    <text x="875" y="325">99.70 ms</text><text x="766" y="356">78.41 ms</text>
+  </g>
+  <line x1="340" y1="207" x2="340" y2="367" stroke="#536887" stroke-width="2"/>
+  <rect x="340" y="211" width="552.032" height="24" rx="5" fill="#61748f"/>
+  <rect x="340" y="242" width="382.564" height="24" rx="5" fill="#8cc6fc"/>
+  <rect x="340" y="307" width="518.44" height="24" rx="5" fill="#61748f"/>
+  <rect x="340" y="338" width="407.732" height="24" rx="5" fill="#8cc6fc"/>
+  <line x1="60" y1="389" x2="1140" y2="389" stroke="#31415d"/>
+  <text x="60" y="420" fill="#b9c7db" font-family="Arial,sans-serif" font-size="17">All compared windows matched. In-memory timings exclude Parquet I/O and model training.</text>
+</svg>

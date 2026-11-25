@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">Kronos performance across three checkpoints on the RTX 4090 Laptop GPU</title>
+<desc id="desc">Stable AC power. Median timings across three synthetic input histories for each checkpoint: Kronos-mini 11.78 seconds reference versus 0.71 seconds native; Kronos-small 59.72 seconds reference versus 2.05 seconds native; Kronos-base 226.05 seconds reference versus 5.36 seconds native. 9,216 paths compared to the reference.</desc>
+<defs>
+  <linearGradient id="accent">
+  <stop stop-color="#60a5fa"/>
+  <stop offset="1" stop-color="#a78bfa"/>
+  </linearGradient>
+  </defs>
+<rect x="0" y="0" width="1200" height="720" rx="28" fill="#0c1426"/>
+  <text x="57" y="54" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2">RTX 4090 LAPTOP GPU  /  VERIFIED AC POWER  /  CUDA 13</text>
+  <text x="56" y="113" fill="#f8fafc" font-family="Arial,sans-serif" font-size="43" font-weight="700" >Kronos full-window inference</text>
+  <text x="58" y="150" fill="#b9c7db" font-family="Arial,sans-serif" font-size="19" font-weight="400" >512 historical candles · 15 forecast steps · 1,024 paths per case</text>
+  <rect x="60" y="176" width="13" height="13" rx="3" fill="#536782"/>
+  <text x="83" y="188" fill="#c3d1e8" font-family="Arial,sans-serif" font-size="16" font-weight="400" >PR #393 cache fallback</text>
+  <rect x="312" y="176" width="13" height="13" rx="3" fill="url(#accent)"/>
+  <text x="335" y="188" fill="#c3d1e8" font-family="Arial,sans-serif" font-size="16" font-weight="400" >Rust / CUDA</text>
+  <g>
+  <rect x="42" y="210" width="1116" height="104" rx="16" fill="#16243a"/>
+  <text x="63" y="254" fill="#f8fafc" font-family="Arial,sans-serif" font-size="25" font-weight="700" >Kronos-mini</text>
+  <text x="63" y="280" fill="#a7b8d2" font-family="Arial,sans-serif" font-size="15" font-weight="400" >3 histories</text>
+  <rect x="306" y="230" width="412" height="24" rx="5" fill="#536782"/>
+  <rect x="306" y="267" width="24.838305771920705" height="24" rx="5" fill="url(#accent)"/>
+  <text x="734" y="249" fill="#ecf5ff" font-family="Arial,sans-serif" font-size="20" font-weight="700" >11.78 s</text>
+  <text x="347.8383057719207" y="286" fill="#c8b9ff" font-family="Arial,sans-serif" font-size="20" font-weight="700" >0.71 s</text>
+  <text x="1127" y="273" fill="#bba9ff" font-family="Arial,sans-serif" font-size="33" font-weight="700" text-anchor="end">16.6×</text>
+  </g>
+  <g>
+  <rect x="42" y="328" width="1116" height="104" rx="16" fill="#16243a"/>
+  <text x="63" y="372" fill="#f8fafc" font-family="Arial,sans-serif" font-size="25" font-weight="700" >Kronos-small</text>
+  <text x="63" y="398" fill="#a7b8d2" font-family="Arial,sans-serif" font-size="15" font-weight="400" >3 histories</text>
+  <rect x="306" y="348" width="412" height="24" rx="5" fill="#536782"/>
+  <rect x="306" y="385" width="14.142177900417307" height="24" rx="5" fill="url(#accent)"/>
+  <text x="734" y="367" fill="#ecf5ff" font-family="Arial,sans-serif" font-size="20" font-weight="700" >59.72 s</text>
+  <text x="337.1421779004173" y="404" fill="#c8b9ff" font-family="Arial,sans-serif" font-size="20" font-weight="700" >2.05 s</text>
+  <text x="1127" y="391" fill="#bba9ff" font-family="Arial,sans-serif" font-size="33" font-weight="700" text-anchor="end">29.1×</text>
+  </g>
+  <g>
+  <rect x="42" y="446" width="1116" height="104" rx="16" fill="#16243a"/>
+  <text x="63" y="490" fill="#f8fafc" font-family="Arial,sans-serif" font-size="25" font-weight="700" >Kronos-base</text>
+  <text x="63" y="516" fill="#a7b8d2" font-family="Arial,sans-serif" font-size="15" font-weight="400" >3 histories</text>
+  <rect x="306" y="466" width="412" height="24" rx="5" fill="#536782"/>
+  <rect x="306" y="503" width="9.774608014771553" height="24" rx="5" fill="url(#accent)"/>
+  <text x="734" y="485" fill="#ecf5ff" font-family="Arial,sans-serif" font-size="20" font-weight="700" >226.05 s</text>
+  <text x="332.77460801477156" y="522" fill="#c8b9ff" font-family="Arial,sans-serif" font-size="20" font-weight="700" >5.36 s</text>
+  <text x="1127" y="509" fill="#bba9ff" font-family="Arial,sans-serif" font-size="33" font-weight="700" text-anchor="end">42.2×</text>
+  </g>
+  <text x="59" y="593" fill="#b9c7db" font-family="Arial,sans-serif" font-size="17" font-weight="400" >Median per route across the same three cases. Bar lengths are scaled within each checkpoint.</text>
+  <text x="59" y="625" fill="#9fb0c9" font-family="Arial,sans-serif" font-size="16" font-weight="400" >Both routes warmed up. Timings exclude model loading and archive writes.</text>
+  <rect x="42" y="654" width="1116" height="44" rx="8" fill="#332743"/>
+  <text x="59" y="682" fill="#ffd7a4" font-family="Arial,sans-serif" font-size="18" font-weight="700" >1 of 9,216 paths outside parity tolerance</text>
+</svg>

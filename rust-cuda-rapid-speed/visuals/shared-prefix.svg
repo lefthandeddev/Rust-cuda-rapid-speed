@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Reuse historical context across forecast paths</title>
+  <desc id="desc">For each shifted history window the runtime computes the historical prefix once and shares its attention state across many individually retained forecast paths.</desc>
+  <defs><linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#60a5fa"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
+  <rect width="1200" height="340" rx="28" fill="#0e1729"/>
+  <text x="54" y="59" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">THE IDEA</text>
+  <text x="54" y="101" fill="#f8fafc" font-family="Arial,sans-serif" font-size="28" font-weight="700">Compute each shifted history prefix once. Share it across paths.</text>
+  <rect x="55" y="150" width="260" height="112" rx="16" fill="#1b2c46" stroke="#4c6284"/>
+  <text x="80" y="194" fill="#f8fafc" font-family="Arial,sans-serif" font-size="21" font-weight="700">Historical candles</text>
+  <text x="80" y="226" fill="#b5c5d8" font-family="Arial,sans-serif" font-size="16">One shifted window</text>
+  <path d="M315 206 H375" fill="none" stroke="#8ca5c6" stroke-width="3"/>
+  <path d="M365 198 L378 206 L365 214" fill="none" stroke="#8ca5c6" stroke-width="3"/>
+  <rect x="383" y="150" width="322" height="112" rx="16" fill="#1e3150" stroke="#718bd3"/>
+  <text x="408" y="194" fill="#f8fafc" font-family="Arial,sans-serif" font-size="21" font-weight="700">Shared prefix attention</text>
+  <text x="408" y="226" fill="#b5c5d8" font-family="Arial,sans-serif" font-size="16">Compute once per shift</text>
+  <path d="M705 206 H765" fill="none" stroke="#8ca5c6" stroke-width="3"/>
+  <path d="M755 198 L768 206 L755 214" fill="none" stroke="#8ca5c6" stroke-width="3"/>
+  <rect x="773" y="150" width="371" height="112" rx="16" fill="#202a4c" stroke="#8e7fd8"/>
+  <text x="798" y="194" fill="#f8fafc" font-family="Arial,sans-serif" font-size="21" font-weight="700">Individual forecast paths</text>
+  <path d="M802 235 C838 211 855 258 892 227 S947 241 975 222 S1030 247 1062 220 S1110 236 1120 215" fill="none" stroke="url(#accent)" stroke-width="3"/>
+  <text x="56" y="309" fill="#9fb0c9" font-family="Arial,sans-serif" font-size="15">A conceptual view of the full-window optimization; the model and tokenizer use their published checkpoints.</text>
+</svg>

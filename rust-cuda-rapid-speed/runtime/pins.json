@@ -1,0 +1,38 @@
+{
+  "upstream_revision": "67b630e67f6a18c9e9be918d9b4337c960db1e9a",
+  "upstream_files": {
+    "model/__init__.py": "f8f856ca3fedadcaac97e196be23d1aeda1c3c9ffe8903d66d43ea3bcac6240c",
+    "model/kronos.py": "0a5f90282e2039c2de0771473419715c845def154896dbd0f5747837e6241032",
+    "model/module.py": "a07edbadc0e96804c8158c021bbc6063bb7cc43b34d7fc470d5c8ff2005a409f"
+  },
+  "artifacts": {
+    "Kronos-mini": {
+      "revision": "f4e68697d9d5aed55cef5c96aabc3376bcad9f81",
+      "config_git_blob": "93bce6627b291219e82c0da530c11658979d8328",
+      "weights_sha256": "a7d5f37e2e9fbd9891f7d7d4f72574512dd1f704fee14223e0a8cd0fbf54197c",
+      "tokenizer": "Kronos-Tokenizer-2k"
+    },
+    "Kronos-small": {
+      "revision": "901c26c1332695a2a8f243eb2f37243a37bea320",
+      "config_git_blob": "66df12427eadc6ad1980fae63ad5aef4f93bc9d6",
+      "weights_sha256": "b082dfcbd8e8c142a725c8bbb99781802f38fec81210e13479effb32b3c3e020",
+      "tokenizer": "Kronos-Tokenizer-base"
+    },
+    "Kronos-base": {
+      "revision": "2b554741eca47781b64468546e77fef3e85130e6",
+      "config_git_blob": "b38b53ec92facc89fc178f641a951cbe9730ecc7",
+      "weights_sha256": "abff193acab6db1a0368e9773e75799d11403b6d054ee6d5f0a11aeabc5f4b83",
+      "tokenizer": "Kronos-Tokenizer-base"
+    },
+    "Kronos-Tokenizer-2k": {
+      "revision": "26966d0035065a0cae0ebad7af8ece35bc1fb51c",
+      "config_git_blob": "d17521b9d532419e3f173460e5e6b95ee4c0787d",
+      "weights_sha256": "b97ec46b3b72160509e289183eaf7bdf5f0dac5bb9b49522f6d46638a99a8717"
+    },
+    "Kronos-Tokenizer-base": {
+      "revision": "0e0117387f39004a9016484a186a908917e22426",
+      "config_git_blob": "050b676e14720956dc6ff93a755e65dee5536807",
+      "weights_sha256": "59d85f6af76a2c3b8240ea06cb21db4213b4eeca053f246b23e29cf832fc6bee"
+    }
+  }
+}

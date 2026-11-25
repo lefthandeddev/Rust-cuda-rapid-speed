@@ -1,0 +1,92 @@
+{
+  "append_only_window": {
+    "pr393": {
+      "cache_requested": true,
+      "cached_calls": 32,
+      "context": 497,
+      "elapsed_s": 9.770139400000062,
+      "fallback_warning": false,
+      "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+      "peak_allocated_bytes": 364408320,
+      "peak_reserved_bytes": 471859200,
+      "torch": "2.13.0+cu130"
+    },
+    "pr393_parity": {
+      "bit_exact": true,
+      "max_abs_difference": 0.0,
+      "outside_tolerance": 0,
+      "paths": 1024
+    },
+    "reference": {
+      "cache_requested": false,
+      "cached_calls": 0,
+      "context": 497,
+      "elapsed_s": 12.224352899999758,
+      "fallback_warning": false,
+      "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+      "peak_allocated_bytes": 380851712,
+      "peak_reserved_bytes": 513802240,
+      "torch": "2.13.0+cu130"
+    }
+  },
+  "comparison_commit": "6189b25227ea700edd90f303ffa97235d9d6c86c",
+  "dispatch_groups": 32,
+  "fixture": "deterministic normalized synthetic candles",
+  "full_window": {
+    "pr393": {
+      "cache_requested": true,
+      "cached_calls": 0,
+      "context": 512,
+      "elapsed_s": 12.40872279999985,
+      "fallback_warning": true,
+      "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+      "peak_allocated_bytes": 380911616,
+      "peak_reserved_bytes": 513802240,
+      "torch": "2.13.0+cu130"
+    },
+    "pr393_parity": {
+      "bit_exact": true,
+      "max_abs_difference": 0.0,
+      "outside_tolerance": 0,
+      "paths": 1024
+    },
+    "reference": {
+      "cache_requested": false,
+      "cached_calls": 0,
+      "context": 512,
+      "elapsed_s": 12.91233770000008,
+      "fallback_warning": false,
+      "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+      "peak_allocated_bytes": 380911616,
+      "peak_reserved_bytes": 513802240,
+      "torch": "2.13.0+cu130"
+    },
+    "rust_cuda": {
+      "elapsed_s": 1.5671272,
+      "fallback_rows": 75,
+      "parity": {
+        "bit_exact": false,
+        "max_abs_difference": 5.7220458984375e-6,
+        "outside_tolerance": 0,
+        "paths": 1024
+      },
+      "replay_exact": true
+    }
+  },
+  "hardware": {
+    "compute_major": 8,
+    "compute_minor": 9,
+    "free_bytes": 15728640000,
+    "name": "NVIDIA GeForce RTX 4090 Laptop GPU",
+    "total_bytes": 17170956288
+  },
+  "horizon": 15,
+  "legacy_seed_batch": 32,
+  "model": "Kronos-mini",
+  "paths": 1024,
+  "sampler_status": "fused sampler passed local ATen RNG and draw checks",
+  "seed": 482731,
+  "temperature": 1,
+  "top_k": 0,
+  "top_p": 1
+}

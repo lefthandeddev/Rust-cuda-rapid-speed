@@ -1,0 +1,334 @@
+{
+  "benchmark_binary_sha256": "c8e248d46062a8ed4f9490be7aca1eef7c650e5c54d19f05024b5ef67811a89a",
+  "cases": [
+    {
+      "compute_capability": "8.9",
+      "dispatch_groups": 32,
+      "fixture": "periodic",
+      "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+      "model": "Kronos-mini",
+      "native_elapsed_s": [
+        0.6418748,
+        0.5899567
+      ],
+      "native_fallback_rows": 75,
+      "parity": {
+        "bit_exact": false,
+        "max_abs_difference": 5.7220458984375e-6,
+        "outside_tolerance": 0,
+        "paths": 1024
+      },
+      "passed": true,
+      "reference": {
+        "cache_requested": true,
+        "cached_calls": 0,
+        "context": 512,
+        "elapsed_s": 17.823926200000074,
+        "fallback_warning": true,
+        "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+        "peak_allocated_bytes": 380911616,
+        "peak_reserved_bytes": 513802240,
+        "torch": "2.13.0+cu130"
+      },
+      "reference_fallback_confirmed": true,
+      "replay_exact_all_paths": true,
+      "sampler_status": "fused sampler passed local ATen RNG and draw checks",
+      "seed": 482731,
+      "seed_batch": 32
+    },
+    {
+      "compute_capability": "8.9",
+      "dispatch_groups": 32,
+      "fixture": "uptrend",
+      "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+      "model": "Kronos-mini",
+      "native_elapsed_s": [
+        0.5763995,
+        0.5633614
+      ],
+      "native_fallback_rows": 58,
+      "parity": {
+        "bit_exact": false,
+        "max_abs_difference": 4.0531158447265625e-6,
+        "outside_tolerance": 0,
+        "paths": 1024
+      },
+      "passed": true,
+      "reference": {
+        "cache_requested": true,
+        "cached_calls": 0,
+        "context": 512,
+        "elapsed_s": 18.964877300000012,
+        "fallback_warning": true,
+        "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+        "peak_allocated_bytes": 380911616,
+        "peak_reserved_bytes": 513802240,
+        "torch": "2.13.0+cu130"
+      },
+      "reference_fallback_confirmed": true,
+      "replay_exact_all_paths": true,
+      "sampler_status": "fused sampler passed local ATen RNG and draw checks",
+      "seed": 77119,
+      "seed_batch": 32
+    },
+    {
+      "compute_capability": "8.9",
+      "dispatch_groups": 32,
+      "fixture": "volatile-reversal",
+      "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+      "model": "Kronos-mini",
+      "native_elapsed_s": [
+        0.5817147,
+        0.5449941
+      ],
+      "native_fallback_rows": 59,
+      "parity": {
+        "bit_exact": false,
+        "max_abs_difference": 3.337860107421875e-6,
+        "outside_tolerance": 0,
+        "paths": 1024
+      },
+      "passed": true,
+      "reference": {
+        "cache_requested": true,
+        "cached_calls": 0,
+        "context": 512,
+        "elapsed_s": 19.191612100000043,
+        "fallback_warning": true,
+        "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+        "peak_allocated_bytes": 380911616,
+        "peak_reserved_bytes": 513802240,
+        "torch": "2.13.0+cu130"
+      },
+      "reference_fallback_confirmed": true,
+      "replay_exact_all_paths": true,
+      "sampler_status": "fused sampler passed local ATen RNG and draw checks",
+      "seed": 912457,
+      "seed_batch": 32
+    },
+    {
+      "compute_capability": "8.9",
+      "dispatch_groups": 32,
+      "fixture": "periodic",
+      "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+      "model": "Kronos-small",
+      "native_elapsed_s": [
+        2.5466783,
+        2.692305
+      ],
+      "native_fallback_rows": 71,
+      "parity": {
+        "bit_exact": false,
+        "max_abs_difference": 5.602836608886719e-6,
+        "outside_tolerance": 0,
+        "paths": 1024
+      },
+      "passed": true,
+      "reference": {
+        "cache_requested": true,
+        "cached_calls": 0,
+        "context": 512,
+        "elapsed_s": 95.60212969999998,
+        "fallback_warning": true,
+        "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+        "peak_allocated_bytes": 396422656,
+        "peak_reserved_bytes": 499122176,
+        "torch": "2.13.0+cu130"
+      },
+      "reference_fallback_confirmed": true,
+      "replay_exact_all_paths": true,
+      "sampler_status": "fused sampler passed local ATen RNG and draw checks",
+      "seed": 482731,
+      "seed_batch": 16
+    },
+    {
+      "compute_capability": "8.9",
+      "dispatch_groups": 32,
+      "fixture": "uptrend",
+      "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+      "model": "Kronos-small",
+      "native_elapsed_s": [
+        1.9345485999999998,
+        2.2295348
+      ],
+      "native_fallback_rows": 49,
+      "parity": {
+        "bit_exact": false,
+        "max_abs_difference": 8.821487426757812e-6,
+        "outside_tolerance": 0,
+        "paths": 1024
+      },
+      "passed": true,
+      "reference": {
+        "cache_requested": true,
+        "cached_calls": 0,
+        "context": 512,
+        "elapsed_s": 92.89650030000008,
+        "fallback_warning": true,
+        "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+        "peak_allocated_bytes": 396422656,
+        "peak_reserved_bytes": 499122176,
+        "torch": "2.13.0+cu130"
+      },
+      "reference_fallback_confirmed": true,
+      "replay_exact_all_paths": true,
+      "sampler_status": "fused sampler passed local ATen RNG and draw checks",
+      "seed": 77119,
+      "seed_batch": 16
+    },
+    {
+      "compute_capability": "8.9",
+      "dispatch_groups": 32,
+      "fixture": "volatile-reversal",
+      "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+      "model": "Kronos-small",
+      "native_elapsed_s": [
+        2.4261599,
+        2.6211665
+      ],
+      "native_fallback_rows": 62,
+      "parity": {
+        "bit_exact": false,
+        "max_abs_difference": 3.337860107421875e-6,
+        "outside_tolerance": 0,
+        "paths": 1024
+      },
+      "passed": true,
+      "reference": {
+        "cache_requested": true,
+        "cached_calls": 0,
+        "context": 512,
+        "elapsed_s": 95.16797180000005,
+        "fallback_warning": true,
+        "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+        "peak_allocated_bytes": 396422656,
+        "peak_reserved_bytes": 499122176,
+        "torch": "2.13.0+cu130"
+      },
+      "reference_fallback_confirmed": true,
+      "replay_exact_all_paths": true,
+      "sampler_status": "fused sampler passed local ATen RNG and draw checks",
+      "seed": 912457,
+      "seed_batch": 16
+    },
+    {
+      "compute_capability": "8.9",
+      "dispatch_groups": 32,
+      "fixture": "periodic",
+      "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+      "model": "Kronos-base",
+      "native_elapsed_s": [
+        7.5867626999999995,
+        7.6310747
+      ],
+      "native_fallback_rows": 58,
+      "parity": {
+        "bit_exact": false,
+        "max_abs_difference": 3.635883331298828e-6,
+        "outside_tolerance": 0,
+        "paths": 1024
+      },
+      "passed": true,
+      "reference": {
+        "cache_requested": true,
+        "cached_calls": 0,
+        "context": 512,
+        "elapsed_s": 356.5711538999999,
+        "fallback_warning": true,
+        "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+        "peak_allocated_bytes": 663577088,
+        "peak_reserved_bytes": 796917760,
+        "torch": "2.13.0+cu130"
+      },
+      "reference_fallback_confirmed": true,
+      "replay_exact_all_paths": true,
+      "sampler_status": "fused sampler passed local ATen RNG and draw checks",
+      "seed": 482731,
+      "seed_batch": 8
+    },
+    {
+      "compute_capability": "8.9",
+      "dispatch_groups": 32,
+      "fixture": "uptrend",
+      "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+      "model": "Kronos-base",
+      "native_elapsed_s": [
+        7.9379279,
+        8.3446189
+      ],
+      "native_fallback_rows": 72,
+      "parity": {
+        "bit_exact": false,
+        "max_abs_difference": 2.5307998657226562,
+        "outside_tolerance": 1,
+        "paths": 1024
+      },
+      "passed": false,
+      "reference": {
+        "cache_requested": true,
+        "cached_calls": 0,
+        "context": 512,
+        "elapsed_s": 365.7585965999999,
+        "fallback_warning": true,
+        "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+        "peak_allocated_bytes": 663577088,
+        "peak_reserved_bytes": 796917760,
+        "torch": "2.13.0+cu130"
+      },
+      "reference_fallback_confirmed": true,
+      "replay_exact_all_paths": true,
+      "sampler_status": "fused sampler passed local ATen RNG and draw checks",
+      "seed": 77119,
+      "seed_batch": 8
+    },
+    {
+      "compute_capability": "8.9",
+      "dispatch_groups": 32,
+      "fixture": "volatile-reversal",
+      "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+      "model": "Kronos-base",
+      "native_elapsed_s": [
+        5.3428179,
+        5.3543374
+      ],
+      "native_fallback_rows": 56,
+      "parity": {
+        "bit_exact": false,
+        "max_abs_difference": 5.125999450683594e-6,
+        "outside_tolerance": 0,
+        "paths": 1024
+      },
+      "passed": true,
+      "reference": {
+        "cache_requested": true,
+        "cached_calls": 0,
+        "context": 512,
+        "elapsed_s": 252.79046799999992,
+        "fallback_warning": true,
+        "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+        "peak_allocated_bytes": 663577088,
+        "peak_reserved_bytes": 796917760,
+        "torch": "2.13.0+cu130"
+      },
+      "reference_fallback_confirmed": true,
+      "replay_exact_all_paths": true,
+      "sampler_status": "fused sampler passed local ATen RNG and draw checks",
+      "seed": 912457,
+      "seed_batch": 8
+    }
+  ],
+  "comparison_commit": "6189b25227ea700edd90f303ffa97235d9d6c86c",
+  "history": 512,
+  "horizon": 15,
+  "passed": false,
+  "paths_per_case": 1024,
+  "schema": 1,
+  "temperature": 1,
+  "timing": "One warmed reference call and two warmed native calls per case. Setup and archive writes excluded.",
+  "tolerance": {
+    "absolute_normalized": 0.0005,
+    "float32_ulps": 2
+  },
+  "top_k": 0,
+  "top_p": 1
+}
